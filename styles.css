@@ -1,0 +1,39 @@
+body {
+    margin: 20px;
+    color : #2b2839;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.avatar{
+    width : 150px;
+}
+
+.card{
+    width : 400px;
+    display: flex;
+    padding : 20px;
+    justify-content: space-around;
+    margin : 0 auto;
+    /* margin-left: auto;
+    margin-right: auto; */
+    text-align: center;
+
+    background : #ddebf8;
+    /* border: 2px solid; */
+    border-radius: 1em;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.card img{
+    border-radius: 100%;
+}
+
+.card h3:hover{
+    color : blueviolet;
+}
+
+img:hover{
+    opacity: 0.6;
+}
+.border-blue{
+    border : 1px dotted blue;
+}
